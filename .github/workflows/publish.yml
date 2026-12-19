@@ -19,13 +19,13 @@ jobs:
     env:
       PRODUCTION: t
     steps:
-      - uses: actions/checkout@v7
-      - uses: ruby/setup-ruby-pkgs@v1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ruby/setup-ruby-pkgs@2233d39c1315c667a2970436418b520a6300124e # v1.33.5
         with:
           bundler-cache: true
           apt-get: libxml2-utils
       - run: bundle exec rake
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site
-      - uses: actions/deploy-pages@v5
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
