@@ -1,7 +1,7 @@
 ---
 title: "Semantic Versioning is Dead"
 short: |
-  It's time for you to either invest in your upgrade capabilities or turn your apps off. If you can't upgrade dependencies quickly, you're going to be out of business quickly. It doesn't make sense to use a versioning scheme that enables slow updates.
+  It's time for you to either invest in your upgrade capabilities or turn your apps off. It doesn't make sense to use a versioning scheme that enables slow updates.
 date: 2026-12-18
 ---
 
