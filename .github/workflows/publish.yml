@@ -9,13 +9,16 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
-permissions:
-  pages: write
-  id-token: write
+permissions: {}
 
 jobs:
   build:
+    name: Build and deploy
     runs-on: ubuntu-latest
+    permissions:
+      contents: read # actions/checkout
+      pages: write # actions/deploy-pages
+      id-token: write # actions/deploy-pages
     env:
       PRODUCTION: t
     steps:
